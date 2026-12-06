@@ -99,7 +99,7 @@ export default function Hero() {
                 className="sticker h-[0.78em] w-[1.15em] rounded-[999px]"
               />
               <RotatingBadge
-                text="marketing ✿ intern ✿ 2027 ✿ "
+                text="marketing ✿ student ✿ NDU ✿ "
                 className="absolute -bottom-[0.2em] -left-[0.18em] h-[0.5em] w-[0.5em] rounded-full bg-paper/90 backdrop-blur"
               >
                 <Heart className="h-[0.16em] w-[0.16em] text-cherry" />
@@ -122,8 +122,7 @@ export default function Hero() {
               {profile.title}
             </p>
             <p className="mt-4 max-w-xl text-[clamp(1.35rem,2.4vw,1.9rem)] leading-snug text-pretty">
-              Hi, I&apos;m Joanna, a <em className="font-serif italic">people-first</em> marketing
-              student at Notre Dame University. {profile.tagline}
+              {profile.hello}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
@@ -158,7 +157,7 @@ export default function Hero() {
             className="grid grid-cols-1 gap-3 text-sm sm:grid-cols-2"
           >
             {[
-              { k: "Program", v: "BBA – Marketing, NDU", c: "bg-lilac" },
+              { k: "Program", v: "Business – Marketing, NDU", c: "bg-lilac" },
               { k: "Based in", v: profile.location, c: "bg-mint" },
               { k: "Email", v: profile.email, href: `mailto:${profile.email}`, c: "bg-blush", wide: true },
               { k: "Phone", v: profile.phone, href: profile.phoneHref, c: "bg-butter" },

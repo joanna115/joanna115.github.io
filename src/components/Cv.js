@@ -13,8 +13,8 @@ export default function Cv() {
           <SectionHead
             num="02"
             tone="lilac"
-            kicker="Curriculum Vitae"
-            title={<>Where I&apos;ve <Em className="text-cherry">learned</Em> &amp; worked</>}
+            kicker="Job seeking documents"
+            title={<>Curriculum <Em className="text-cherry">Vitae</Em></>}
           />
           <Reveal className="mb-12 shrink-0 md:mb-16">
             <a

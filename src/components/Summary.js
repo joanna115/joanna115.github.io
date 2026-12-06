@@ -12,8 +12,8 @@ export default function Summary() {
       <div className="mx-auto max-w-7xl">
         <SectionHead
           num="01"
-          kicker="Professional Summary · Video introduction"
-          title={<>Curious about people, <Em className="text-cherry">serious</Em> about results.</>}
+          kicker="About me"
+          title={<>Professional <Em className="text-cherry">Summary</Em></>}
         />
         <div className="grid items-start gap-16 lg:grid-cols-[1.35fr_1fr] lg:gap-20">
           <div>
@@ -26,6 +26,10 @@ export default function Summary() {
                   {p}
                 </p>
               ))}
+              <p className="mt-8 max-w-2xl rounded-2xl bg-blush/70 px-5 py-4 leading-relaxed">
+                <span className="font-display text-xs font-bold uppercase tracking-[0.18em] text-cherry">Career goal · </span>
+                {summary.goal}
+              </p>
             </Reveal>
             <dl className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4">
               {summary.stats.map((s, i) => (

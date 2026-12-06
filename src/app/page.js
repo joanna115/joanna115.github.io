@@ -27,7 +27,7 @@ export default function Home() {
         <Hero />
         <div className="overflow-hidden py-6">
           <Marquee
-            items={["Marketing", "Market research", "Content creation", "Client communication", "Campaign planning", "Brand presentation"]}
+            items={["Market Research", "Competitor Analysis", "Content Creation", "Marketing Campaign Planning", "Sales Reporting", "Customer Service"]}
           />
         </div>
         <Contents />

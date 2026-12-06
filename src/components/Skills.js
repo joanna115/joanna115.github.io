@@ -20,9 +20,8 @@ export default function Skills() {
         <SectionHead
           num="03"
           tone="butter"
-          kicker="Skills list"
-          title={<>Skills I&apos;ve <Em className="text-cherry">earned</Em>, not just listed</>}
-          intro="Every skill below has a story: where I built it, and how I use it now."
+          kicker="Job seeking documents"
+          title={<>Skills &amp; where I <Em className="text-cherry">developed</Em> them</>}
         />
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -40,19 +39,14 @@ export default function Skills() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                 </div>
-                <p className={`mt-4 inline-flex w-fit items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold ${tone[s.color]}`}>
-                  Built at · {s.developed}
-                </p>
-                <dl className="mt-5 space-y-4 text-[0.95rem] leading-relaxed">
-                  <div>
-                    <dt className="font-display text-xs font-bold uppercase tracking-[0.18em] text-ink-soft">How I developed it</dt>
-                    <dd className="mt-1">{s.how}</dd>
-                  </div>
-                  <div>
-                    <dt className="font-display text-xs font-bold uppercase tracking-[0.18em] text-ink-soft">How I apply it</dt>
-                    <dd className="mt-1">{s.applied}</dd>
-                  </div>
-                </dl>
+                <ul className="mt-5 space-y-4 text-[0.95rem] leading-relaxed">
+                  {s.evidence.map((e) => (
+                    <li key={e.text}>
+                      <p className={`inline-flex w-fit rounded-full px-3 py-1 text-xs font-semibold ${tone[s.color]}`}>{e.source}</p>
+                      <p className="mt-2">“{e.text}”</p>
+                    </li>
+                  ))}
+                </ul>
               </article>
             </Reveal>
           ))}

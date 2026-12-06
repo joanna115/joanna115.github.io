@@ -1,7 +1,6 @@
 import { certifications, languages } from "@/content/profile";
 import SectionHead from "./SectionHead";
 import Reveal from "./Reveal";
-import Bar from "./Bar";
 import Em from "./Em";
 import { Star } from "./Shapes";
 
@@ -12,8 +11,8 @@ export default function Certifications() {
         <SectionHead
           num="09"
           tone="peach"
-          kicker="Certifications · Professional development · Languages"
-          title={<>Always <Em className="text-cherry">learning</Em></>}
+          kicker="Professional development"
+          title={<>Certifications &amp; <Em className="text-cherry">Languages</Em></>}
         />
         <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
           <div className="grid gap-5 sm:grid-cols-2">
@@ -36,14 +35,11 @@ export default function Certifications() {
           <Reveal delay={0.15}>
             <div className="h-full rounded-[2rem] bg-ink p-7 text-paper md:p-9">
               <p className="font-display text-xs font-bold uppercase tracking-[0.2em] text-butter">Languages</p>
-              <ul className="mt-8 space-y-7">
-                {languages.map((l, i) => (
-                  <li key={l.name}>
-                    <div className="mb-2 flex items-baseline justify-between">
-                      <span className="font-display text-2xl font-bold">{l.name}</span>
-                      <span className="font-serif text-lg italic text-bubble">{l.level}</span>
-                    </div>
-                    <Bar pct={l.pct} delay={i * 0.1} className={["bg-bubble", "bg-butter", "bg-mint"][i]} />
+              <ul className="mt-8 divide-y divide-paper/15">
+                {languages.map((l) => (
+                  <li key={l.name} className="flex items-baseline justify-between gap-4 py-5 first:pt-0 last:pb-0">
+                    <span className="font-display text-3xl font-bold">{l.name}</span>
+                    <span className="font-serif text-xl italic text-bubble">{l.level}</span>
                   </li>
                 ))}
               </ul>

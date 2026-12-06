@@ -11,9 +11,9 @@ export default function CoverLetter() {
         <SectionHead
           num="04"
           tone="peach"
-          kicker="Sample cover letter"
-          title={<>A letter, <Em className="text-cherry">from me</Em> to you</>}
-          intro={`Written for the ${coverLetter.role} position at ${coverLetter.company}.`}
+          kicker="Job seeking documents"
+          title={<>Cover <Em className="text-cherry">Letter</Em></>}
+          intro={`${coverLetter.role} · ${coverLetter.company}`}
         />
 
         <Reveal y={50} className="relative mx-auto max-w-3xl">
@@ -38,9 +38,7 @@ export default function CoverLetter() {
               </address>
             </header>
             <div className="mt-8 text-[1.05rem] leading-[1.75]">
-              <p className="font-semibold">To: {coverLetter.to}, {coverLetter.company}</p>
-              <p className="font-semibold">Re: {coverLetter.role} position</p>
-              <p className="mt-5">Dear {coverLetter.to},</p>
+              <p>Dear {coverLetter.to},</p>
               {coverLetter.paragraphs.map((p, i) => (
                 <p key={i} className="mt-5 text-pretty">
                   {p}

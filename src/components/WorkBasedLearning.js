@@ -19,9 +19,9 @@ export default function WorkBasedLearning() {
         <SectionHead
           num="05"
           tone="mint"
-          kicker="Work-based learning · Job shadowing"
-          title={<>A day inside a <Em className="text-cherry">paid media</Em> agency</>}
-          intro={`${shadowing.companyNote} I shadowed the founder to see how campaigns are planned, run and measured.`}
+          kicker="Work-based learning"
+          title={<>Job <Em className="text-cherry">Shadowing</Em></>}
+          intro={`${shadowing.company}: ${shadowing.companyNote}`}
         />
 
         <div className="grid gap-6 lg:grid-cols-[1fr_1.5fr]">
@@ -54,8 +54,8 @@ export default function WorkBasedLearning() {
             <div className="h-full rounded-[2rem] border-2 border-ink bg-paper p-3 md:p-4">
               <div className="grid grid-cols-[2rem_1fr] gap-x-4 px-4 pb-3 pt-4 md:grid-cols-[2rem_1fr_1.2fr]">
                 <span aria-hidden="true" />
-                <p className="font-display text-xs font-bold uppercase tracking-[0.18em] text-ink-soft">Activity observed</p>
-                <p className="hidden font-display text-xs font-bold uppercase tracking-[0.18em] text-ink-soft md:block">What I learned</p>
+                <p className="font-display text-xs font-bold uppercase tracking-[0.18em] text-ink-soft">Activity and tasks observed</p>
+                <p className="hidden font-display text-xs font-bold uppercase tracking-[0.18em] text-ink-soft md:block">New knowledge and/or skills learned</p>
               </div>
               <ol>
                 {shadowing.log.map((row, i) => (
@@ -77,10 +77,10 @@ export default function WorkBasedLearning() {
         <div className="mt-16 grid gap-10 lg:grid-cols-[1fr_1.5fr]">
           <Reveal>
             <h3 className="font-display text-[clamp(1.8rem,3.5vw,2.8rem)] font-extrabold leading-tight tracking-tight">
-              The <Em className="text-cherry">informational</Em> interview
+              Questions for the <Em className="text-cherry">employee</Em> I shadowed
             </h3>
             <p className="mt-4 max-w-md leading-relaxed text-ink-soft">
-              Questions I asked {shadowing.host}, who studied Finance at LAU and spent 8 years at Publicis Dubai before founding House of Performance.
+              {shadowing.host} · {shadowing.hostTitle}
             </p>
           </Reveal>
           <Reveal delay={0.1}>
@@ -94,7 +94,7 @@ export default function WorkBasedLearning() {
             <Star className="absolute right-10 top-10 h-12 w-12 animate-wiggle text-butter" />
             <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-bubble/30 blur-3xl" aria-hidden="true" />
             <p className="relative font-display text-xs font-bold uppercase tracking-[0.22em] text-bubble">
-              Letter of recommendation · Supervisor comments
+              Supervisor comments
             </p>
             <blockquote className="relative mt-8 max-w-4xl font-serif text-[clamp(1.6rem,3.4vw,2.9rem)] leading-[1.18] text-balance">
               “{shadowing.supervisorQuote}”

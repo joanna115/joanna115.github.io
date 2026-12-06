@@ -16,8 +16,8 @@ export default function Coursework() {
         <SectionHead
           num="07"
           tone="lilac"
-          kicker={`${enl231.course} · Sample coursework`}
-          title={<>Learning to <Em className="text-cherry">present</Em> myself</>}
+          kicker="Coursework"
+          title={<>{enl231.course} · Sample <Em className="text-cherry">Coursework</Em></>}
         />
 
         {/* course reflection */}
@@ -74,12 +74,14 @@ export default function Coursework() {
                   </div>
                 ))}
               </dl>
-              <p className="mt-8 font-display text-xs font-bold uppercase tracking-[0.2em] text-ink-soft">What I noticed</p>
-              <ul className="mt-3 space-y-3">
-                {obs.insights.map((t) => (
-                  <li key={t} className="flex gap-3 leading-relaxed">
+              <p className="mt-8 font-display text-xs font-bold uppercase tracking-[0.2em] text-ink-soft">From our report</p>
+              <ul className="mt-3 space-y-4">
+                {obs.quotes.map((t) => (
+                  <li key={t.q} className="flex gap-3 leading-relaxed">
                     <Star className="mt-1 h-4 w-4 shrink-0 text-cherry" />
-                    {t}
+                    <span>
+                      <span className="font-semibold">{t.q}: </span>“{t.a}”
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -110,22 +112,20 @@ export default function Coursework() {
                     <div className="mb-1.5 flex items-baseline justify-between gap-4">
                       <span className="font-display text-lg font-bold">
                         {t.name}
-                        {i === 0 && (
+                        {t.top && (
                           <span className="ml-2 rounded-full bg-bubble px-2 py-0.5 align-middle text-[0.65rem] font-bold uppercase tracking-wider text-ink">
-                            Top trait
+                            Highest
                           </span>
                         )}
                       </span>
                       <span className="font-display text-2xl font-extrabold tabular-nums">{t.score}</span>
                     </div>
                     <Bar pct={Math.round((t.score / bigFive.max) * 100)} delay={i * 0.08} className={barTones[i]} />
-                    <p className="mt-1.5 text-sm text-paper/60">{t.note}</p>
                   </li>
                 ))}
               </ul>
-              <p className="mt-8 border-t border-paper/15 pt-6 font-serif text-xl italic leading-snug">{bigFive.takeaway}</p>
-              <p className="mt-3 text-xs text-paper/50">
-                Scores out of {bigFive.max} · Source: {bigFive.source}
+              <p className="mt-8 text-xs text-paper/50">
+                Scale 0–{bigFive.max} · Source: {bigFive.source}
               </p>
             </article>
           </Reveal>
@@ -135,7 +135,7 @@ export default function Coursework() {
             <article className="rounded-[2rem] border-2 border-ink bg-mint/60 p-7 md:p-10">
               <p className="font-display text-xs font-bold uppercase tracking-[0.2em] text-ink-soft">Learning style</p>
               <h3 className="mt-2 font-display text-[clamp(1.8rem,3vw,2.4rem)] font-extrabold tracking-tight">
-                I&apos;m a <Em className="text-cherry">kinesthetic</Em> learner
+                I am a <Em className="text-cherry">Kinesthetic</Em> Learner
               </h3>
               <p className="mt-3 font-serif text-xl italic">“{ls.quote}”</p>
               <div className="mx-auto mt-6 max-w-sm rotate-[-1.5deg]">
@@ -148,7 +148,14 @@ export default function Coursework() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-5 leading-relaxed text-ink/80">{ls.takeaway}</p>
+              <ul className="mt-6 space-y-2">
+                {ls.notes.map((n) => (
+                  <li key={n} className="flex gap-3 leading-relaxed">
+                    <span className="text-cherry" aria-hidden="true">✿</span>
+                    {n}
+                  </li>
+                ))}
+              </ul>
             </article>
           </Reveal>
         </div>

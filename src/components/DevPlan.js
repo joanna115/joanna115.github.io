@@ -13,8 +13,8 @@ export default function DevPlan() {
         <SectionHead
           num="08"
           tone="bubble"
-          kicker="Professional development plan"
-          title={<>Where I&apos;m <Em className="text-cherry">headed</Em> next</>}
+          kicker="Job seeking documents"
+          title={<>Professional Development <Em className="text-cherry">Plan</Em></>}
         />
 
         {/* long-term goal */}
@@ -73,24 +73,6 @@ export default function DevPlan() {
           ))}
         </ol>
 
-        {/* progress */}
-        <Reveal className="mt-10">
-          <div className="rounded-[2rem] bg-ink p-7 text-paper md:p-10">
-            <h3 className="font-display text-[clamp(1.6rem,3vw,2.4rem)] font-extrabold tracking-tight">
-              Progress <Em className="text-bubble">so far</Em>
-            </h3>
-            <ul className="mt-6 grid gap-4 md:grid-cols-2">
-              {devPlan.progress.map((p) => (
-                <li key={p} className="flex gap-4 rounded-2xl border border-paper/15 p-4 leading-relaxed">
-                  <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-mint text-sm font-bold text-ink" aria-hidden="true">
-                    ✓
-                  </span>
-                  {p}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </Reveal>
       </div>
     </section>
   );

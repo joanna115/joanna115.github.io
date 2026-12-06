@@ -11,10 +11,10 @@ export default function Contents() {
       <div className="mx-auto max-w-7xl">
         <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <h2 id="contents-title" className="font-display text-[clamp(2.4rem,6vw,4.8rem)] font-extrabold leading-[0.95] tracking-[-0.035em]">
-            What&apos;s <Em className="text-cherry">inside</Em>
+            Table of <Em className="text-cherry">Contents</Em>
           </h2>
           <p className="max-w-sm text-ink-soft">
-            Ten chapters, in order. Jump straight to any section, or open the contents menu at any time from the top bar.
+            Select a section to jump to it. The Contents button at the top opens this list at any time.
           </p>
         </Reveal>
         <ol className="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-5">

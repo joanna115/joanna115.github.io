@@ -85,7 +85,7 @@ export default function Nav() {
               href="#contact"
               className="hidden rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-paper transition-transform duration-300 hover:-rotate-2 hover:scale-105 sm:inline-block"
             >
-              Let&apos;s talk ✿
+              Contact
             </a>
             <button
               type="button"

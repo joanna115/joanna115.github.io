@@ -61,14 +61,14 @@ export default function VideoIntro() {
                     <path d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5Z" fill="currentColor" />
                   </svg>
                 </span>
-                <span className="font-display text-lg font-bold">Hi, I&apos;m Joanna 👋</span>
+                <span className="font-display text-lg font-bold">Hello, I&apos;m Joanna Geara</span>
                 <span className="text-sm text-paper/75">Tap to watch with sound</span>
               </motion.button>
             )}
           </AnimatePresence>
         </div>
         <figcaption className="flex items-center justify-between gap-3 px-4 pb-2 pt-4 text-paper">
-          <span className="font-display text-sm font-bold">Video introduction</span>
+          <span className="font-display text-sm font-bold">{videoIntro.title}</span>
           <button
             type="button"
             onClick={() => setShowTranscript((v) => !v)}

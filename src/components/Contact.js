@@ -24,8 +24,8 @@ export default function Contact() {
             <span className="font-display text-xs font-semibold uppercase tracking-[0.22em] text-paper/60">Contact &amp; references</span>
           </div>
           <h2 className="mt-6 font-display text-[clamp(3rem,10vw,8.5rem)] font-extrabold leading-[0.88] tracking-[-0.05em]">
-            Let&apos;s make <br />
-            <Em className="text-bubble">something</Em> great.
+            Contact &amp; <br />
+            <Em className="text-bubble">References</Em>
           </h2>
         </Reveal>
 
@@ -34,7 +34,7 @@ export default function Contact() {
             href={`mailto:${profile.email}`}
             className="group inline-flex items-center gap-4 rounded-full bg-paper py-3 pl-7 pr-3 font-display text-lg font-bold text-ink transition-transform duration-500 ease-spring hover:-rotate-2 hover:scale-105 md:text-2xl"
           >
-            Say hello to Joanna
+            Email Joanna
             <span className="grid h-12 w-12 place-items-center rounded-full bg-bubble transition-transform duration-500 ease-out-quint group-hover:-rotate-45 md:h-14 md:w-14" aria-hidden="true">
               →
             </span>
@@ -80,9 +80,6 @@ export default function Contact() {
                 <p className="mt-2 text-sm text-ink-soft">{r.note}</p>
               </li>
             ))}
-            <li className="grid place-items-center rounded-3xl border-2 border-dashed border-paper/25 p-6 text-center text-paper/60">
-              Additional references available on request.
-            </li>
           </ul>
         </Reveal>
       </div>
@@ -91,12 +88,12 @@ export default function Contact() {
         <Marquee
           tone="bg-butter"
           tilt="rotate-1"
-          items={["Open to internships", "Marketing", "Media planning", "Client servicing", "Content creation", "Jbeil, Lebanon"]}
+          items={["Sales", "Customer service", "Communication", "Teamwork", "Organization", "Digital marketing", "Content creation"]}
         />
       </div>
 
       <footer className="relative mx-auto mt-16 flex max-w-7xl flex-col items-start justify-between gap-4 px-5 text-sm text-paper/50 md:flex-row md:items-center md:px-10">
-        <p>© 2026 {profile.firstName} {profile.middleName} {profile.lastName}. Made with ✿ in Lebanon.</p>
+        <p>© 2026 {profile.firstName} {profile.middleName} {profile.lastName}</p>
         <a href="#top" className="rounded-full border border-paper/20 px-4 py-2 transition-colors hover:bg-paper hover:text-ink">
           Back to top ↑
         </a>
