@@ -55,9 +55,9 @@ export default function Hero() {
         <motion.div style={{ rotate }} className="absolute right-[8%] top-28 hidden md:block">
           <Flower className="h-20 w-20 animate-float text-bubble" />
         </motion.div>
-        <Star className="absolute left-[6%] top-[52%] h-10 w-10 animate-wiggle text-cherry" />
+        <Star className="absolute left-[6%] top-[52%] h-10 w-10 animate-wiggle text-gold" />
         <Heart className="absolute bottom-24 right-[18%] h-9 w-9 animate-float text-peach [animation-delay:-2s]" />
-        <Star className="absolute right-[30%] top-32 h-6 w-6 animate-float text-ink [animation-delay:-4s]" />
+        <Star className="absolute right-[30%] top-32 h-6 w-6 animate-float text-gold [animation-delay:-4s]" />
       </motion.div>
 
       <div className="mx-auto max-w-7xl">
@@ -68,7 +68,7 @@ export default function Hero() {
           className="flex flex-wrap items-center gap-3"
         >
           <span className="sticker-sm rounded-full bg-butter px-3 py-1 font-display text-xs font-bold uppercase tracking-[0.18em]">
-            Portfolio ’26
+            Portfolio · 2026
           </span>
           <span className="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-paper/70 px-3 py-1 text-xs font-medium backdrop-blur">
             <span className="relative flex h-2 w-2">
@@ -79,7 +79,7 @@ export default function Hero() {
           </span>
         </motion.div>
 
-        <h1 className="mt-8 font-display font-extrabold leading-[0.82] tracking-[-0.055em] text-[clamp(4.5rem,20vw,15rem)]">
+        <h1 className="mt-8 font-display font-bold leading-[0.86] tracking-[-0.045em] text-[clamp(4.5rem,20vw,15rem)]">
           <span className="sr-only">
             {profile.firstName} {profile.middleName} {profile.lastName}, {profile.title}
           </span>
@@ -102,7 +102,7 @@ export default function Hero() {
                 text="marketing ✿ student ✿ NDU ✿ "
                 className="absolute -bottom-[0.2em] -left-[0.18em] h-[0.5em] w-[0.5em] rounded-full bg-paper/90 backdrop-blur"
               >
-                <Heart className="h-[0.16em] w-[0.16em] text-cherry" />
+                <Star className="h-[0.16em] w-[0.16em] text-gold" />
               </RotatingBadge>
             </motion.span>
             <span className="relative">

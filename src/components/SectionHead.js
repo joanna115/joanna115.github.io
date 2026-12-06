@@ -1,29 +1,16 @@
 import Reveal from "./Reveal";
 import { Star } from "./Shapes";
 
-export default function SectionHead({ num, kicker, title, intro, tone = "bubble" }) {
-  const tones = {
-    bubble: "bg-bubble",
-    lilac: "bg-lilac",
-    butter: "bg-butter",
-    mint: "bg-mint",
-    peach: "bg-peach",
-    sky: "bg-sky",
-  };
+export default function SectionHead({ num, kicker, title, intro }) {
   return (
     <Reveal className="mb-12 md:mb-16">
-      <div className="flex items-center gap-3">
-        <span
-          className={`sticker-sm inline-flex h-9 min-w-9 items-center justify-center rounded-full px-2 font-display text-sm font-bold ${tones[tone]}`}
-        >
-          {num}
-        </span>
-        <span className="font-display text-xs font-semibold uppercase tracking-[0.22em] text-ink-soft">
-          {kicker}
-        </span>
-        <Star className="h-4 w-4 text-cherry" />
+      <div className="flex items-center gap-4">
+        <span className="shrink-0 whitespace-nowrap font-serif text-2xl italic leading-none text-cherry md:text-3xl">No. {num}</span>
+        <span className="h-px w-8 shrink-0 bg-gold md:w-16" aria-hidden="true" />
+        <span className="text-xs font-semibold uppercase tracking-[0.24em] text-ink-soft">{kicker}</span>
+        <Star className="hidden h-3.5 w-3.5 shrink-0 text-gold sm:block" />
       </div>
-      <h2 className="mt-5 max-w-4xl font-display text-[clamp(2.4rem,6vw,4.8rem)] font-extrabold leading-[0.95] tracking-[-0.035em] text-balance">
+      <h2 className="mt-6 max-w-4xl font-display text-[clamp(2.6rem,6.4vw,5.2rem)] font-bold leading-[0.95] tracking-[-0.03em] text-balance">
         {title}
       </h2>
       {intro && (

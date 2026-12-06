@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "motion/react";
 import { profile, sections } from "@/content/profile";
-import { Flower } from "./Shapes";
 
 const primary = ["summary", "cv", "skills", "work-based-learning", "development-plan"];
 
@@ -46,11 +45,11 @@ export default function Nav() {
           className="flex w-full max-w-5xl items-center justify-between gap-2 rounded-full border border-ink/10 bg-paper/85 py-2 pl-3 pr-2 shadow-[0_8px_30px_-12px_rgba(43,22,51,0.25)] backdrop-blur-xl"
         >
           <a href="#top" className="group flex items-center gap-2 rounded-full pr-2" aria-label="Back to top">
-            <span className="relative grid h-10 w-10 place-items-center">
-              <Flower className="absolute inset-0 h-10 w-10 text-bubble transition-transform duration-700 ease-out-quint group-hover:rotate-180" />
+            <span className="grid h-10 w-10 place-items-center rounded-full bg-bubble ring-2 ring-gold/60 ring-offset-2 ring-offset-paper transition-transform duration-700 ease-out-quint group-hover:rotate-[360deg]">
+              <span className="font-serif text-lg italic leading-none text-ink">jg</span>
             </span>
-            <span className="font-display text-lg font-extrabold tracking-tight">
-              Joanna<span className="text-cherry">.</span>
+            <span className="font-display text-lg font-semibold tracking-tight">
+              Joanna Geara
             </span>
           </a>
 

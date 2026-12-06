@@ -17,13 +17,12 @@ export default function Contact() {
       <Heart className="absolute right-[30%] top-40 hidden h-10 w-10 animate-float text-peach md:block" />
       <div className="relative mx-auto max-w-7xl px-5 md:px-10">
         <Reveal>
-          <div className="flex items-center gap-3">
-            <span className="inline-flex h-9 min-w-9 items-center justify-center rounded-full border-[1.5px] border-paper bg-bubble px-2 font-display text-sm font-bold text-ink">
-              10
-            </span>
-            <span className="font-display text-xs font-semibold uppercase tracking-[0.22em] text-paper/60">Contact &amp; references</span>
+          <div className="flex items-center gap-4">
+            <span className="font-serif text-2xl italic leading-none text-bubble md:text-3xl">No. 10</span>
+            <span className="h-px w-10 bg-gold md:w-16" aria-hidden="true" />
+            <span className="text-xs font-semibold uppercase tracking-[0.24em] text-paper/60">Contact</span>
           </div>
-          <h2 className="mt-6 font-display text-[clamp(3rem,10vw,8.5rem)] font-extrabold leading-[0.88] tracking-[-0.05em]">
+          <h2 className="mt-6 font-display text-[clamp(3rem,10vw,8.5rem)] font-bold leading-[0.9] tracking-[-0.04em]">
             Contact &amp; <br />
             <Em className="text-bubble">References</Em>
           </h2>

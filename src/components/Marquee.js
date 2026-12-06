@@ -9,9 +9,9 @@ export default function Marquee({ items, tone = "bg-bubble", tilt = "-rotate-2",
         style={reverse ? { animationDirection: "reverse" } : undefined}
       >
         {row.map((t, i) => (
-          <span key={i} className="flex items-center gap-8 font-display text-2xl font-extrabold uppercase tracking-tight md:text-3xl">
+          <span key={i} className="flex items-center gap-8 font-serif text-3xl italic md:text-4xl">
             {t}
-            <Star className="h-5 w-5 text-ink" />
+            <Star className="h-5 w-5 text-ink/80" />
           </span>
         ))}
       </div>

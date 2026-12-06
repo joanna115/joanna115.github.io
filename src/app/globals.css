@@ -13,9 +13,11 @@
   --color-mint: #b5ead7;
   --color-peach: #ffbe98;
   --color-sky: #b8dcff;
+  --color-gold: #c39a45;
+  --color-champagne: #f5e6c8;
 
-  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-instrument), ui-serif, Georgia, serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
   --font-sans: var(--font-dm), ui-sans-serif, system-ui, sans-serif;
 
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
@@ -50,6 +52,21 @@ body {
   color: var(--color-ink);
   font-family: var(--font-sans);
   text-rendering: optimizeLegibility;
+}
+
+/* Fraunces personality: soft upright headings, wonky italics */
+.font-display {
+  font-variation-settings: "SOFT" 100, "WONK" 0;
+}
+.font-serif {
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+}
+/* small uppercase labels stay in the clean sans */
+.font-display.uppercase,
+.font-display.text-xs,
+.font-display.text-sm {
+  font-family: var(--font-sans);
+  font-variation-settings: normal;
 }
 
 ::selection {

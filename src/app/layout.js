@@ -1,16 +1,12 @@
-import { Bricolage_Grotesque, Instrument_Serif, DM_Sans } from "next/font/google";
+import { Fraunces, DM_Sans } from "next/font/google";
 import SmoothScroll from "@/components/SmoothScroll";
 import "./globals.css";
 
-const bricolage = Bricolage_Grotesque({
-  variable: "--font-bricolage",
+// Fraunces: soft, slightly wonky serif used for headings and italic accents.
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
   subsets: ["latin"],
-});
-
-const instrument = Instrument_Serif({
-  variable: "--font-instrument",
-  subsets: ["latin"],
-  weight: "400",
+  axes: ["SOFT", "WONK", "opsz"],
   style: ["normal", "italic"],
 });
 
@@ -33,7 +29,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${bricolage.variable} ${instrument.variable} ${dmSans.variable} antialiased`}
+      className={`${fraunces.variable} ${dmSans.variable} antialiased`}
     >
       <body className="grain min-h-screen overflow-x-clip">
         <SmoothScroll />
